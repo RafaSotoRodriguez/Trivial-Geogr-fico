@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TrivialGeo.MainPage">
+
+    <Grid>
+        
+        <Image Source="mapa.png"
+               Aspect="AspectFill"
+               Opacity="0.6" />
+
+        
+        <VerticalStackLayout Padding="40"
+                             Spacing="40"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center">
+
+            <Label Text="Selecciona un modo de juego:"
+                   TextColor="#FF383636"
+                   FontAttributes="Bold"
+                   FontSize="30"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+
+            <HorizontalStackLayout Spacing="15"
+                                   HorizontalOptions="Center">
+
+                <Button x:Name="BtnCapitales"
+                        Text="Capitales (10 países)"
+                        FontSize="20"
+                        SemanticProperties.Hint="Ir a preguntas de capitales"
+                        Clicked="OnCapitalesClicked"
+                        BackgroundColor="White"
+                        TextColor="Black" />
+
+                <Button x:Name="BtnPaises"
+                        Text="Países (10 capitales)"
+                        FontSize="20"
+                        SemanticProperties.Hint="Ir a preguntas de países"
+                        Clicked="OnPaisesClicked"
+                        BackgroundColor="White"
+                        TextColor="Black" />
+
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

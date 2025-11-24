@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TrivialGeo.CapitalesPage"
+             Title="Capitales">
+
+    <Grid>
+        <Image Source="capitales.png"
+               Aspect="AspectFill"
+               Opacity="0.6" />
+
+        <VerticalStackLayout Padding="40" Spacing="35" VerticalOptions="Center">
+            <Label x:Name="LblPregunta"
+                   FontSize="30"
+                   TextColor="#FF332D2D"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontAttributes="Bold" />
+
+            <Button x:Name="BtnOpcion1"
+                    Clicked="OpcionesClicked"
+                    HorizontalOptions="Center"
+                    FontSize="20"
+                    BackgroundColor="#F5F5F5"
+                    TextColor="Black" />
+
+            <Button x:Name="BtnOpcion2"
+                    Clicked="OpcionesClicked"
+                    HorizontalOptions="Center"
+                    FontSize="20"
+                    BackgroundColor="#F5F5F5"
+                    TextColor="Black" />
+
+            <Button x:Name="BtnOpcion3"
+                    Clicked="OpcionesClicked"
+                    HorizontalOptions="Center"
+                    FontSize="20"
+                    BackgroundColor="#F5F5F5"
+                    TextColor="Black" />
+
+            <Button x:Name="BtnOpcion4"
+                    Clicked="OpcionesClicked"
+                    HorizontalOptions="Center"
+                    FontSize="20"
+                    BackgroundColor="#F5F5F5"
+                    TextColor="Black" />
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Label x:Name="LblAciertos"
+                       Grid.Column="0"
+                       FontSize="22"
+                       TextColor="#FF07B107"
+                       HorizontalOptions="Start"
+                       Margin="10" />
+
+                <Label x:Name="LblFallos"
+                       Grid.Column="1"
+                       FontSize="22"
+                       TextColor="#FFB80000"
+                       HorizontalOptions="End"
+                       Margin="10" />
+            </Grid>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>
